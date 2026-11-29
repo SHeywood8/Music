@@ -93,6 +93,12 @@
 <ul>
 <li><a href='https://openscrobbler.com/scrobble/album/view/dsid/release-26533244'>Tekkno</a> (2022) <a href='https://www.discogs.com/release/26533244'>🖸</a></li>
 </ul></details>
+<details><summary>Erra (3)</summary>
+<ul>
+<li><a href='https://openscrobbler.com/scrobble/album/view/dsid/release-27344523'>Erra</a> (2021) <a href='https://www.discogs.com/release/27344523'>🖸</a></li>
+<li><a href='https://openscrobbler.com/scrobble/album/view/dsid/release-31350055'>Cure</a> (2024) <a href='https://www.discogs.com/release/31350055'>🖸</a></li>
+<li><a href='https://openscrobbler.com/scrobble/album/view/dsid/release-36684820'>Silence Outlives The Earth</a> (2026) <a href='https://www.discogs.com/release/36684820'>🖸</a></li>
+</ul></details>
 <details><summary>Evanescence</summary>
 <ul>
 <li><a href='https://openscrobbler.com/scrobble/album/view/dsid/release-372966'>Fallen</a> (2003) <a href='https://www.discogs.com/release/372966'>🖸</a></li>
@@ -180,6 +186,10 @@
 <li><a href='https://openscrobbler.com/scrobble/album/view/dsid/release-37842921'>Danger Days: The True Lives Of The Fabulous Killjoys (Deluxe Edition)</a> (2026) <a href='https://www.discogs.com/release/37842921'>🖸</a></li>
 <li><a href='https://openscrobbler.com/scrobble/album/view/dsid/release-38802165'>The Black Parade (Deluxe Edition)</a> (2026) <a href='https://www.discogs.com/release/38802165'>🖸</a></li>
 </ul></details>
+<details><summary>Northlane</summary>
+<ul>
+<li><a href='https://openscrobbler.com/scrobble/album/view/dsid/release-11480737'>Node</a> (2015) <a href='https://www.discogs.com/release/11480737'>🖸</a></li>
+</ul></details>
 <details><summary>Of Virtue</summary>
 <ul>
 <li><a href='https://openscrobbler.com/scrobble/album/view/dsid/release-29216830'>Omen</a> (2023) <a href='https://www.discogs.com/release/29216830'>🖸</a></li>
@@ -214,6 +224,10 @@
 <ul>
 <li><a href='https://openscrobbler.com/scrobble/album/view/dsid/release-3519113'>The Sound Of Madness</a> (2008) <a href='https://www.discogs.com/release/3519113'>🖸</a></li>
 <li><a href='https://openscrobbler.com/scrobble/album/view/dsid/release-23753531'>Planet Zero</a> (2022) <a href='https://www.discogs.com/release/23753531'>🖸</a></li>
+</ul></details>
+<details><summary>Silent Planet</summary>
+<ul>
+<li><a href='https://openscrobbler.com/scrobble/album/view/dsid/release-17583766'>When The End Began</a> (2018) <a href='https://www.discogs.com/release/17583766'>🖸</a></li>
 </ul></details>
 <details><summary>Skid Row</summary>
 <ul>
@@ -262,6 +276,11 @@
 <li><a href='https://openscrobbler.com/scrobble/album/view/dsid/release-765229'>Remastered: Metallica's Master Of Puppets Revisited</a> (2006) <a href='https://www.discogs.com/release/765229'>🖸</a></li>
 <li><a href='https://openscrobbler.com/scrobble/album/view/dsid/release-618779'>Dark Side Of The 80s</a> (2023) <a href='https://www.discogs.com/release/618779'>🖸</a></li>
 </ul></details>
+<details><summary>Void Of Vision (2)</summary>
+<ul>
+<li><a href='https://openscrobbler.com/scrobble/album/view/dsid/release-14223471'>Hyperdaze</a> (2019) <a href='https://www.discogs.com/release/14223471'>🖸</a></li>
+<li><a href='https://openscrobbler.com/scrobble/album/view/dsid/release-32350023'>What I'll Leave Behind</a> (2024) <a href='https://www.discogs.com/release/32350023'>🖸</a></li>
+</ul></details>
 <details><summary>Wage War</summary>
 <ul>
 <li><a href='https://openscrobbler.com/scrobble/album/view/dsid/release-31684481'>Stigma</a> (2024) <a href='https://www.discogs.com/release/31684481'>🖸</a></li>
@@ -287,4 +306,4 @@
 </ul></details>
 
 
-<p>Total Albums: 116</p>
+<p>Total Albums: 123</p>
