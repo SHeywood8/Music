@@ -96,7 +96,8 @@ class ArtistNode():
         album_found, orig_album_node = self.get_album(album.name)
         if not album_found:
             self.albums.append(album)
-            album.set_artist(self)
+            if album.artist != self:
+                album.set_artist(self)
         else:
             if album.release_date != None:
                 orig_album_node.set_release_date(album.release_date)
@@ -195,9 +196,11 @@ class MusicDatabase():
             artist_found, orig_artist_node = self.get_artist(artist_node.name)
             if not artist_found:
                 self.add_artist(artist_node)
+                artist_node.add_album(album)
+                print(artist_node)
             else:
-                album.set_artist(orig_artist_node)
                 orig_artist_node.add_album(album)
+                album.set_artist(orig_artist_node)
         else:
             print("Cannot add Album without Artist.")
         return
@@ -221,19 +224,7 @@ class MusicDatabase():
         return albums
 
     def to_html(self):
-        html = """<h1>Music</h1>
-
-<h3>Links</h3>
-
-<a href="https://www.last.fm/user/Jam847">last.fm</a>
-
-<a href="https://openscrobbler.com/">OpenScrobbler</a>
-
-<a href="https://www.discogs.com/user/jam847/collection">Discogs (🖸)</a>
-
-<h3>CDs</h3>
-
-"""
+        html = ""
         total_album_count = 0
         for artist in self.artists:
             artist_html, artist_album_count = artist.to_html()

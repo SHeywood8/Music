@@ -307,3 +307,38 @@
 
 
 <p>Total Albums: 123</p>
+
+<h3>Vinyls</h3>
+
+<details><summary>Bad Omens</summary>
+<ul>
+<li><a href='https://openscrobbler.com/scrobble/album/view/dsid/release-28490362'>Bad Omens</a> (2016) <a href='https://www.discogs.com/release/28490362'>🖸</a></li>
+</ul></details>
+<details><summary>Bring Me The Horizon (2)</summary>
+<ul>
+<li><a href='https://openscrobbler.com/scrobble/album/view/dsid/release-17204263'>Post Human: Survival Horror</a> (2021) <a href='https://www.discogs.com/release/17204263'>🖸</a></li>
+<li><a href='https://openscrobbler.com/scrobble/album/view/dsid/release-31844768'>Post Human: Nex Gen</a> (2024) <a href='https://www.discogs.com/release/31844768'>🖸</a></li>
+</ul></details>
+<details><summary>Future Palace</summary>
+<ul>
+<li><a href='https://openscrobbler.com/scrobble/album/view/dsid/release-31702736'>Distortion</a> (2024) <a href='https://www.discogs.com/release/31702736'>🖸</a></li>
+</ul></details>
+<details><summary>Linkin Park</summary>
+<ul>
+<li><a href='https://openscrobbler.com/scrobble/album/view/dsid/release-32286705'>From Zero</a> (2024) <a href='https://www.discogs.com/release/32286705'>🖸</a></li>
+</ul></details>
+<details><summary>Sleeping With Sirens</summary>
+<ul>
+<li><a href='https://openscrobbler.com/scrobble/album/view/dsid/release-24886220'>Complete Collapse</a> (2022) <a href='https://www.discogs.com/release/24886220'>🖸</a></li>
+</ul></details>
+<details><summary>The Sisters Of Mercy</summary>
+<ul>
+<li><a href='https://openscrobbler.com/scrobble/album/view/dsid/release-142871'>This Corrosion</a> (1987) <a href='https://www.discogs.com/release/142871'>🖸</a></li>
+</ul></details>
+<details><summary>Various Artists</summary>
+<ul>
+<li><a href='https://openscrobbler.com/scrobble/album/view/dsid/release-1996636'>The History Of Rock (Volume Thirty One)</a> (1985) <a href='https://www.discogs.com/release/1996636'>🖸</a></li>
+</ul></details>
+
+
+<p>Total Albums: 8</p>
