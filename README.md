@@ -339,6 +339,10 @@
 <ul>
 <li><a href='https://openscrobbler.com/scrobble/album/view/dsid/release-1996636'>The History Of Rock (Volume Thirty One)</a> (1985) <a href='https://www.discogs.com/release/1996636'>🖸</a></li>
 </ul></details>
+<details><summary>Void Of Vision</summary>
+<ul>
+<li><a href='https://openscrobbler.com/scrobble/album/view/dsid/release-30081624'>Chronicles</a> (2023) <a href='https://www.discogs.com/release/30081624'>🖸</a></li>
+</ul></details>
 
 
-<p>Total Albums: 8</p>
+<p>Total Albums: 9</p>
